@@ -1,0 +1,4 @@
+﻿<Application x:Class="TennisHighlightsGUI.App" StartupUri="WPF/PageSwitcher.xaml" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+  <Application.Resources>
+</Application.Resources>
+</Application>

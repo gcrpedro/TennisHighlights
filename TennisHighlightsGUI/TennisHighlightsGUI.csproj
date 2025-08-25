@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <ProjectGuid>{26142D8E-1D1A-49BC-B2BE-29AF77E3251C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TennisHighlightsGUI</RootNamespace>
+    <AssemblyName>TennisHighlightsGUI</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <FileAlignment>512</FileAlignment>
+    <TargetFramework>netcoreapp3.0</TargetFramework>
+    <UseWPF>True</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableDefaultItems>False</EnableDefaultItems>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>TennisHighlightsGUI.ico</ApplicationIcon>
+    <StartupObject>TennisHighlightsGUI.App</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="AxisData.cs" />
+    <Compile Include="ClassifiedRally.cs" />
+    <Compile Include="ColorCorrectionViewModel.cs" />
+    <Compile Include="ColorCorrectionWindow.xaml.cs">
+      <DependentUpon>ColorCorrectionWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Command.cs" />
+    <Compile Include="CustomBooleanToVisibilityConverter.cs" />
+    <Compile Include="ISwitchable.cs" />
+    <Compile Include="MainViewModel.cs" />
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="MultipleFiles\MultipleFilesViewModel.cs" />
+    <Compile Include="MultipleFiles\MultipleFilesWindow.xaml.cs">
+      <DependentUpon>MultipleFilesWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="MultipleFiles\SingleFileViewModel.cs" />
+    <Compile Include="PageSwitcher.cs" />
+    <Compile Include="ProgressInfo.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RallyClassificationData.cs" />
+    <Compile Include="RallyEditViewModel.cs" />
+    <Compile Include="RallyGraphViewModel.cs" />
+    <Compile Include="RallyGraphWindow.cs" />
+    <Compile Include="RallySelectionView.xaml.cs">
+      <DependentUpon>RallySelectionView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="RallySelectionViewModel.cs" />
+    <Compile Include="Switcher.cs" />
+    <Compile Include="VideoConversionScreenViewModel.cs" />
+    <Compile Include="ViewModelBase.cs" />
+    <Compile Include="WPFUtils.cs" />
+    <Compile Include="WPF\AutoSelectAll.cs" />
+    <Compile Include="WPF\BoolToNotBoolConverter.cs" />
+    <Compile Include="WPF\NumberOnlyBehaviour.cs" />
+    <Compile Include="WPF\PageSwitchViewModel.cs" />
+    <Compile Include="WPF\ProgressBar.xaml.cs">
+      <DependentUpon>ProgressBar.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Accord">
+      <HintPath>..\..\..\TennisHighlights\Accord.dll</HintPath>
+    </Reference>
+    <Reference Include="InWit.WPF.MultiRangeSlider">
+      <HintPath>..\..\..\TennisHighlights\InWit.WPF.MultiRangeSlider.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenCvSharp">
+      <HintPath>..\..\..\TennisHighlights\OpenCvSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenCvSharp.Extensions">
+      <HintPath>..\..\..\TennisHighlights\OpenCvSharp.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="OxyPlot">
+      <HintPath>..\..\..\TennisHighlights\OxyPlot.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore">
+      <HintPath>..\..\..\TennisHighlights\PresentationCore.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationFramework">
+      <HintPath>..\..\..\TennisHighlights\PresentationFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Common">
+      <HintPath>..\..\..\TennisHighlights\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Extensions">
+      <HintPath>..\..\..\TennisHighlights\System.Windows.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xaml">
+      <HintPath>..\..\..\TennisHighlights\System.Xaml.dll</HintPath>
+    </Reference>
+    <Reference Include="TennisHighlights">
+      <HintPath>..\..\..\TennisHighlights\TennisHighlights.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Controls.Ribbon" />
+    <Reference Include="OxyPlot.Wpf" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="ColorCorrectionWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MultipleFiles\MultipleFilesWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="rallygraph\rallygraphwindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="RallySelectionView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="WPF\pageswitcher.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="WPF\ProgressBar.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+</Project>
